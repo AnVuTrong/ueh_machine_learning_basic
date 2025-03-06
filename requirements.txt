@@ -6,3 +6,6 @@ seaborn
 notebook
 mglearn
 tqdm
+xgboost
+lightgbm
+catboost
