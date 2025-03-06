@@ -9,3 +9,4 @@ tqdm
 xgboost
 lightgbm
 catboost
+umap-learn
