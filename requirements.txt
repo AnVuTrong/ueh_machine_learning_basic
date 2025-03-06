@@ -10,3 +10,5 @@ xgboost
 lightgbm
 catboost
 umap-learn
+torch
+torchvision
