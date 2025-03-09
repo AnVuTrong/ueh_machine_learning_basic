@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pyw
+*.pyz
+
+# PyInstaller
+*.spec
+
+# VSCode
+.vscode/
+
+# IntelliJ IDEA
+.idea/
+
+# Cursor
+.cursorrules
+
+# Other IDEs
+*.iml
+*.ipr
+*.iws
+
+# Other
+*.logs
+*.log
+*.txt
+*.rst
+*.org
