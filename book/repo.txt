@@ -1,2 +1,0 @@
-https://github.com/ageron/handson-ml3
-https://github.com/amueller/introduction_to_ml_with_python
