@@ -12,3 +12,4 @@ catboost
 umap-learn
 torch
 torchvision
+gensim
