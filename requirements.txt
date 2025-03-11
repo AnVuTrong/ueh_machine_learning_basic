@@ -14,3 +14,9 @@ torch
 torchvision
 gensim
 plotly
+jupyter
+kaggle
+kagglehub
+torchtext
+transformers
+ipywidgets

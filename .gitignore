@@ -29,3 +29,16 @@ __pycache__/
 *.txt
 *.rst
 *.org
+
+# Data
+*.csv
+*.json
+*.pkl
+*.joblib
+*.pickle
+*.npy
+
+# Data folders
+data/
+*/data/
+**/data/
