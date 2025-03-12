@@ -14,7 +14,7 @@ torch
 torchvision
 torchtext
 lightning
-tensorboard
+tensorboard==2.18
 gensim
 plotly
 jupyter
