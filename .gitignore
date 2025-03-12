@@ -42,3 +42,23 @@ __pycache__/
 data/
 */data/
 **/data/
+
+# TensorBoard logs
+tb_logs/
+*/tb_logs/
+**/tb_logs/
+
+# PyTorch Lightning logs
+lightning_logs/
+*/lightning_logs/
+**/lightning_logs/
+
+# PyTorch Lightning checkpoints
+checkpoints/
+*/checkpoints/
+**/checkpoints/
+
+# PyTorch Lightning callbacks
+callbacks/
+*/callbacks/
+**/callbacks/

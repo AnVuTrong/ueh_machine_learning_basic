@@ -12,11 +12,13 @@ catboost
 umap-learn
 torch
 torchvision
+torchtext
+lightning
+tensorboard
 gensim
 plotly
 jupyter
 kaggle
 kagglehub
-torchtext
 transformers
 ipywidgets
