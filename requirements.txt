@@ -22,3 +22,5 @@ kaggle
 kagglehub
 transformers
 ipywidgets
+spacy 
+nltk
