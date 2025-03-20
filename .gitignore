@@ -62,3 +62,7 @@ checkpoints/
 callbacks/
 */callbacks/
 **/callbacks/
+
+# Slides
+slides/
+*.pptx
